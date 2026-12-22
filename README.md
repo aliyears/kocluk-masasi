@@ -26,4 +26,4 @@ HTML, CSS ve JavaScript (framework yok). PDF ve PNG çıktısı için jsPDF ve h
 
 ## Geliştirme notu
 
-Özellikler ve kullanım akışı gerçek koçluk ihtiyaçlarına göre belirlendi; kod Claude (yapay zekâ) ile birlikte geliştirildi.
+Özellikler ve kullanım akışı gerçek koçluk ihtiyaçlarına göre belirlendi.
